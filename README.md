@@ -81,14 +81,23 @@ modify dockerfile
 ARG ENABLED_MODULES="ndk headers-more"
 ```
 
-run build
+run build (local test)
 ```bash
-$ docker build . -t acrool/acrool-nginx:1.0.8
-$ docker push acrool/acrool-nginx:1.0.8
-
-$ docker tag acrool/acrool-nginx:1.0.8 acrool/acrool-nginx:latest
-$ docker push acrool/acrool-nginx:latest
+$ docker build . -t acrool/acrool-nginx:test
 ```
+
+## Release
+bump the version on `main` (updates `package.json` and `CHANGELOG.md`, creates the `v<version>` tag)
+```bash
+$ yarn install
+$ yarn release:patch   # or release:minor / release:major
+$ git push --follow-tags origin main
+```
+
+Pushing the `v<version>` tag triggers [GitHub Actions](.github/workflows/docker-publish.yml), which builds and pushes `acrool/acrool-nginx:<version>` and `acrool/acrool-nginx:latest` to Docker Hub.
+Prerelease versions (`yarn release:alpha` / `yarn release:beta`, e.g. `1.0.10-alpha.0`) only push `acrool/acrool-nginx:<version>` and leave `latest` unchanged.
+
+Required repository secrets: `DOCKERHUB_USERNAME`, `DOCKERHUB_TOKEN`
 
 ## Ref
 - [use module issue](https://github.com/nginxinc/docker-nginx/issues/511#issuecomment-857555895)
