@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.10](https://github.com/acrool/acrool-docker-nginx/compare/v1.0.10-alpha.0...v1.0.10) (2026-12-09)
+
 ### [1.0.10-alpha.0](https://github.com/acrool/acrool-docker-nginx/compare/v1.0.9...v1.0.10-alpha.0) (2026-12-09)
 
 

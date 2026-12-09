@@ -1,7 +1,7 @@
 {
   "name": "acrool-docker-nginx",
   "description": "Add the module (njs, http_headers_more) to the official method, and provide the basic template out of the box\n\n",
-  "version": "1.0.10-alpha.0",
+  "version": "1.0.10",
   "private": true,
   "author": "info@acrool.com",
   "license": "MIT",
