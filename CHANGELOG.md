@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.10-alpha.0](https://github.com/acrool/acrool-docker-nginx/compare/v1.0.9...v1.0.10-alpha.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* 升級 nginx 至 1.31.10 修正 CVE-2026-42945 ([4f46b2f](https://github.com/acrool/acrool-docker-nginx/commit/4f46b2fca0e5d452218fb5a3a6699f380d56c471))
+
 ### [1.0.9](https://github.com/imagine10255/bear-docker-nginx/compare/v1.0.8...v1.0.9) (2022-07-12)
 
 
